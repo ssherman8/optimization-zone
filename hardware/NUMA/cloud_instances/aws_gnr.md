@@ -4,7 +4,8 @@ Notes on AWS EC2 8i instances — the Granite Rapids (Intel Xeon 6) generation �
 NUMA/SNC3 topology, plus key features, specifications versus prior generations, and the
 resulting strengths.
 
-See also: [GNR (C4) on GCP](gcp_gnr.md) — the same processor generation on Google Cloud — and
+See also: [GNR (C4) on GCP](gcp_gnr.md) and [GNR (D-series v7) on Azure](azure_gnr.md) — the same
+processor generation on Google Cloud and Azure — and
 [Cross-Cloud Comparison](cross_cloud.md) for the AWS-versus-GCP node-width differences.
 
 ---

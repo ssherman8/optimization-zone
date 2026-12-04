@@ -76,6 +76,7 @@ We aim to provide a dynamic resource where users can find the latest optimizatio
     - [Cloud Instances](hardware/NUMA/cloud_instances/README.md)
       - [GNR (8i) on AWS](hardware/NUMA/cloud_instances/aws_gnr.md)
       - [GNR (C4) on GCP](hardware/NUMA/cloud_instances/gcp_gnr.md)
+      - [GNR (D-series v7) on Azure](hardware/NUMA/cloud_instances/azure_gnr.md)
       - [Cross-Cloud Comparison](hardware/NUMA/cloud_instances/cross_cloud.md)
   - [PMU](hardware/PMU/README.md)
   - [Priority Core Turbo](hardware/priority_core_turbo/README.md)

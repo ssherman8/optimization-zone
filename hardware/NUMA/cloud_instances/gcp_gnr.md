@@ -4,7 +4,8 @@ Notes on Google Cloud's Intel-based machine series, focused on **C4 with Intel X
 (Granite Rapids)**: NUMA/compute-die topology, the SPR→GNR single-socket delta, and the
 shape/feature comparison against C4-EMR.
 
-See also: [GNR (8i) on AWS](aws_gnr.md) — the same processor generation on AWS — and
+See also: [GNR (8i) on AWS](aws_gnr.md) and [GNR (D-series v7) on Azure](azure_gnr.md) — the same
+processor generation on AWS and Azure — and
 [Cross-Cloud Comparison](cross_cloud.md) for the AWS-versus-GCP node-width differences.
 
 ---
